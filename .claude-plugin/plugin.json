@@ -1,0 +1,19 @@
+{
+  "name": "devmode",
+  "description": "DevMode discipline pack: Superpowers-based skills plus mode gating, token budget, and Dev-Flow coordination",
+  "version": "0.1.0",
+  "author": {
+    "name": "870DudeMcgee"
+  },
+  "homepage": "https://github.com/870DudeMcgee/devmode",
+  "repository": "https://github.com/870DudeMcgee/devmode",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "devmode",
+    "tdd",
+    "debugging",
+    "token-optimization",
+    "workflows"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "devmode",
+  "version": "0.1.0",
+  "description": "DevMode discipline pack: mode gating, token budget, TDD, debugging, and Dev-Flow coordination workflows.",
+  "author": {
+    "name": "870DudeMcgee",
+    "url": "https://github.com/870DudeMcgee"
+  },
+  "homepage": "https://github.com/870DudeMcgee/devmode",
+  "repository": "https://github.com/870DudeMcgee/devmode",
+  "license": "MIT",
+  "keywords": [
+    "devmode",
+    "skills",
+    "tdd",
+    "debugging",
+    "token-optimization",
+    "workflow"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "DevMode",
+    "shortDescription": "Mode-gated, token-aware engineering discipline for coding agents",
+    "longDescription": "DevMode extends Superpowers with mode gating (read-only vs implementation), token budget discipline, Dev-Flow workspace awareness, and silent work mode. Includes all Superpowers skills adapted for cost-efficient, disciplined development.",
+    "developerName": "870DudeMcgee",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ]
+  }
+}
