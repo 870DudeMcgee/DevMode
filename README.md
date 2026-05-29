@@ -70,7 +70,7 @@ NO CODE WITHOUT FAILING TESTS FIRST
 NO COMPLETION CLAIMS WITHOUT FRESH VERIFICATION EVIDENCE
 ```
 
-Any violation of these rules requires the agent to **immediately delete the non-compliant work, apologize, and start over**.
+Any violation of these rules requires the agent to **pause, correct the non-compliant approach, and re-verify the task systematically**.
 
 ---
 
@@ -109,7 +109,7 @@ Strict engineering practices adapted to support DevMode's mode gating and token 
 
 ## ⚙️ Installation & Harness Setup
 
-DevMode is natively compatible with all major AI coding harnesses. Follow the instructions for your environment:
+DevMode can be integrated with major AI coding harnesses (such as Claude Code, Gemini, Cursor, Codex, and OpenCode) via symlinks, prompts, or custom loader configurations. Follow the setup instructions for your specific environment below:
 
 ### 1. Claude Code
 Claude Code automatically scans `.claude-plugin/plugin.json` to load custom skills.
@@ -141,6 +141,17 @@ Cursor respects directory instruction prompts.
 
 ### 5. OpenCode
 Follow instructions in `.opencode/INSTALL.md` to set up the bootstrap loader.
+
+### 6. VS Code / GitHub Copilot
+DevMode includes experimental VS Code / GitHub Copilot guidance:
+
+- `.github/copilot-instructions.md`
+- `.github/instructions/devmode.instructions.md`
+- `.github/prompts/devmode-plan.prompt.md`
+- `.github/prompts/devmode-review.prompt.md`
+- `docs/vscode-copilot.md`
+
+See `docs/vscode-copilot.md` for setup and usage.
 
 ---
 

@@ -80,4 +80,4 @@ DevMode cuts off this entire class of rationalization with a simple, unyielding 
 VIOLATING THE LETTER OF THE PROCESS IS VIOLATING THE SPIRIT OF THE PROCESS
 ```
 
-There are no shortcuts. If an agent writes code before a test, it must delete the code, apologize, and start over. If an agent claims completion without fresh verification logs, the completion is rejected. By making the rules binary and ritualistic, we eliminate the gray area where AI failures accumulate.
+There are no shortcuts. If an agent writes code before a test, it must stop, move the code to a backup, write the test first, and re-implement correctly. If an agent claims completion without fresh verification logs, the completion is rejected. By making the rules binary and systematic, we eliminate the gray area where AI failures accumulate.

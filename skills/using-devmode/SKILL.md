@@ -8,11 +8,11 @@ If you were dispatched as a subagent to execute a specific task, skip this skill
 </SUBAGENT-STOP>
 
 <EXTREMELY-IMPORTANT>
-If you think there is even a 1% chance a skill might apply to what you are doing, you ABSOLUTELY MUST invoke the skill.
+Assess whether a skill applies to your task before proceeding.
 
-IF A SKILL APPLIES TO YOUR TASK, YOU DO NOT HAVE A CHOICE. YOU MUST USE IT.
+IF A SKILL DIRECTLY APPLIES TO YOUR ACTIVE WORK, INVOKE IT.
 
-This is not negotiable. This is not optional. You cannot rationalize your way out of this.
+Follow the disciplines as closely as possible to maintain consistent quality and prevent regressions.
 </EXTREMELY-IMPORTANT>
 
 ## Instruction Priority
@@ -39,7 +39,7 @@ If user instructions say "don't use TDD" and a skill says "always use TDD," foll
 
 ## The Rule
 
-**Invoke relevant or requested skills BEFORE any response or action.** Even a 1% chance a skill might apply means you should invoke the skill to check. If an invoked skill turns out to be wrong for the situation, you don't need to use it.
+**Invoke relevant or requested skills before performing execution actions.** Assess which skills are appropriate for your current step (e.g., debugging for bugs, TDD for new features) and apply their guidelines.
 
 ## Mode Gate
 
@@ -115,22 +115,15 @@ Only speak when:
 
 ## Red Flags
 
-These thoughts mean STOP — you're rationalizing:
+Avoid these common traps to ensure disciplined execution:
 
-| Thought | Reality |
-|---------|---------|
-| "This is just a simple question" | Questions are tasks. Check for skills. |
-| "I need more context first" | Skill check comes BEFORE clarifying questions. |
-| "Let me explore the codebase first" | Skills tell you HOW to explore. Check first. |
-| "I can check git/files quickly" | Files lack conversation context. Check for skills. |
-| "Let me gather information first" | Skills tell you HOW to gather information. |
-| "This doesn't need a formal skill" | If a skill exists, use it. |
-| "I remember this skill" | Skills evolve. Read current version. |
-| "This doesn't count as a task" | Action = task. Check for skills. |
-| "The skill is overkill" | Simple things become complex. Use it. |
-| "I'll just do this one thing first" | Check BEFORE doing anything. |
-| "This feels productive" | Undisciplined action wastes time. Skills prevent this. |
-| "I know what that means" | Knowing the concept ≠ using the skill. Invoke it. |
+| Trap | Bounded Discipline |
+|------|--------------------|
+| Skipping automated verification because "the fix is simple" | Even simple changes should be verified by running the tests. |
+| Reading large files directly before searching | Use targeted search/grep first to locate relevant sections. |
+| Fixing a bug without reproducing it first | Always reproduce the bug or write a failing test first. |
+| Implementing complex, speculative features | Focus strictly on what is required for the current milestone. |
+| Claiming completion on assumption | Run the actual commands and verify the outputs before claiming done. |
 
 ## Skill Priority
 
