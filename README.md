@@ -59,50 +59,49 @@ DevMode converts the agent's environment into a **high-leverage discipline harne
 
 ---
 
-## 🛡️ The Four Iron Laws
+## 🛡️ The Four Gates of DevMode
 
-DevMode-compliant agents are bound by these four immutable laws:
+All development operations are guided by the canonical [DevMode Contract](docs/devmode-contract.md), which structures development into four explicit gates:
 
-```
-NO ACTION WITHOUT MODE CLASSIFICATION FIRST
-NO BROAD READS WITHOUT TARGETED SEARCH FIRST
-NO CODE WITHOUT FAILING TESTS FIRST
-NO COMPLETION CLAIMS WITHOUT FRESH VERIFICATION EVIDENCE
-```
+1. **Mode Gate**: Classify the task (Investigation vs Mutation) before executing tools.
+2. **Context Gate**: Search before performing any broad file reads.
+3. **Change Gate**: Isolate edits and use the correct workflow.
+4. **Verification Gate**: Provide fresh evidence before claiming completion.
 
-Any violation of these rules requires the agent to **pause, correct the non-compliant approach, and re-verify the task systematically**.
+For details on rules priority and violation recovery, see the full [docs/devmode-contract.md](docs/devmode-contract.md).
 
 ---
 
-## 📦 Available Skills (20 total)
+## 📦 Skill Inventory by Gate
 
-DevMode contains a curated library of **20 specialized skills** organized into three distinct categories:
+DevMode includes a curated library of **20 specialized skills** organized under the four operational gates:
 
-### 1. DevMode Originals (The Engine)
-These skills establish the framework's core runtime guardrails:
+### 1. Mode Gate Skills
 *   [**`using-devmode`**](skills/using-devmode/SKILL.md): The master session bootstrap. Dictates mode gating and skill routing.
-*   [**`token-budget`**](skills/token-budget/SKILL.md): Strict token economics. Replaces lazy read loops with search-first patterns.
-*   [**`workspace-isolation`**](skills/workspace-isolation/SKILL.md): Strict workspace boundaries. Prevents edits leaking to protected directories.
-*   [**`worker-handoff`**](skills/worker-handoff/SKILL.md): Rigorous task handoff protocol using verified evidence.
-
-### 2. Core Disciplines & Workflows (Superpowers Adaptations)
-Strict engineering practices adapted to support DevMode's mode gating and token limits:
-*   [**`test-driven-development`**](skills/test-driven-development/SKILL.md): Strict RED-GREEN-REFACTOR loops. No code without tests.
-*   [**`systematic-debugging`**](skills/systematic-debugging/SKILL.md): Investigate before fixing. Includes `root-cause-tracing` and `defense-in-depth` modules.
-*   [**`verification-before-completion`**](skills/verification-before-completion/SKILL.md): Concrete evidence checking before claiming completion.
 *   [**`brainstorming`**](skills/brainstorming/SKILL.md): Multi-approach visual exploration before design doc creation.
 *   [**`writing-plans`**](skills/writing-plans/SKILL.md): Bite-sized, zero-placeholder implementation checklists.
-*   [**`subagent-driven-development`**](skills/subagent-driven-development/SKILL.md): Isolated subagent execution with independent spec and quality reviewers.
 *   [**`executing-plans`**](skills/executing-plans/SKILL.md): Plan execution inside the current session with review gating.
+
+### 2. Context Gate Skills
+*   [**`token-budget`**](skills/token-budget/SKILL.md): Strict token economics. Replaces lazy read loops with search-first patterns.
+*   [**`token-optimization`**](skills/token-optimization/SKILL.md): Project-local lightweight context and search-policy management.
 *   [**`grill-with-docs`**](skills/grill-with-docs/SKILL.md): Interactive spec refinement using `CONTEXT.md` and `ADRs`.
+
+### 3. Change Gate Skills
+*   [**`test-driven-development`**](skills/test-driven-development/SKILL.md): Strict RED-GREEN-REFACTOR loops. No code without tests.
+*   [**`systematic-debugging`**](skills/systematic-debugging/SKILL.md): Investigate before fixing. Includes `root-cause-tracing` and `defense-in-depth` modules.
+*   [**`workspace-isolation`**](skills/workspace-isolation/SKILL.md): Strict workspace boundaries. Prevents edits leaking to protected directories.
+*   [**`using-git-worktrees`**](skills/using-git-worktrees/SKILL.md): Seamlessly provisioning isolated git worktrees.
+*   [**`subagent-driven-development`**](skills/subagent-driven-development/SKILL.md): Isolated subagent execution with independent spec and quality reviewers.
+*   [**`dispatching-parallel-agents`**](skills/dispatching-parallel-agents/SKILL.md): Orchestrating parallel non-dependent sub-tasks.
 *   [**`improve-codebase-architecture`**](skills/improve-codebase-architecture/SKILL.md): Surfacing shallow modules and generating visual deepening reviews.
 *   [**`writing-skills`**](skills/writing-skills/SKILL.md): Applying TDD to process documentation (RED-GREEN-REFACTOR for skills).
 
-### 3. Workflow Utilities
-*   [**`using-git-worktrees`**](skills/using-git-worktrees/SKILL.md): Seamlessly provisioning isolated git worktrees.
+### 4. Verification Gate Skills
+*   [**`verification-before-completion`**](skills/verification-before-completion/SKILL.md): Concrete evidence checking before claiming completion.
+*   [**`worker-handoff`**](skills/worker-handoff/SKILL.md): Rigorous task handoff protocol using verified evidence.
 *   [**`requesting-code-review`**](skills/requesting-code-review/SKILL.md): Preparing clean PR reviews.
 *   [**`receiving-code-review`**](skills/receiving-code-review/SKILL.md): Implementing feedback with technical rigor.
-*   [**`dispatching-parallel-agents`**](skills/dispatching-parallel-agents/SKILL.md): Orchestrating parallel non-dependent sub-tasks.
 *   [**`finishing-a-development-branch`**](skills/finishing-a-development-branch/SKILL.md): Automated branch verification and merge readiness.
 
 ---

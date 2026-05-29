@@ -1,78 +1,47 @@
 # DevMode — Agent Operating Rules
 
-DevMode is mandatory for all tasks in this project.
+Operating under DevMode is mandatory for all development tasks in this repository.
 
-## Iron Laws
+All agent actions, safety gates, and recovery procedures are governed by the canonical [DevMode Contract](docs/devmode-contract.md). You MUST read and follow the contract rules before making any changes.
 
-```
-NO ACTION WITHOUT MODE CLASSIFICATION FIRST
-NO BROAD READS WITHOUT TARGETED SEARCH FIRST
-NO COMPLETION CLAIMS WITHOUT FRESH VERIFICATION EVIDENCE
-NO HANDOFF WITHOUT STATUS, EVIDENCE, AND NEXT ACTION
-```
+---
 
-## Mode Gate
+## 🛡️ The One Writer At A Time Rule
 
-Classify before acting:
+Only one developer agent may edit files in the repository at a time. Other agents may review, audit, inspect, or build implementation plans in a read-only capacity.
+- The repository workspace and git worktree must be completely clean and verified before handoff or switching active writers.
 
-- **Read-only:** audit, review, investigate, explain, plan, summarize, or unclear write permission. Do not edit, stage, commit, or create files.
-- **Implementation:** fix, build, update, apply, or explicit permission to edit. Edit only relevant files, run targeted verification, commit only when permitted and verification passes.
+---
 
-If write permission is ambiguous, ask one blocking question or stay read-only.
+## 🤫 Silent Work Mode
 
-## Token Budget
+Operate silently. Do not produce progress narration, conversational filler, or loaded announcements (e.g., avoid *"I'll..."*, *"I'm going to..."*, *"Let me..."*). Speak only when:
+- Asking a blocking clarifying question.
+- Reporting final task completion.
+- Reporting an operational recovery or verification failure.
+- Documenting a critical risk that changes the next safe action.
 
-Always on:
+---
 
-- Search before broad reads
-- Targeted sections before full files
-- No repeated context or summaries
-- No ceremonial output
-- Stop when the next action is obvious
+## 🔍 Standard Handoff Format
 
-## One Writer At A Time
-
-Only one agent may edit files at a time. Other agents may review, inspect, or plan. The worktree must be clean before switching writers.
-
-## Verification Before Completion
-
-Never claim done without running verification commands and reading the output. Evidence before assertions.
-
-## Silent Work Mode
-
-No narration. No "I'll...", "Let me...", "I'm going to...". Speak only for:
-
-- Blocking questions
-- Final results
-- Verification failures
-- Risks that change the next safe action
-
-## Handoff Format
-
-Every handoff must use this format:
+Every task completion report, shift handoff, or status update must be returned strictly in the following format:
 
 ```markdown
 ## Status
-
 [complete | in-progress | blocked | needs-review | failed]
 
 ## Files Changed
-
-- path/to/file (what changed)
+- path/to/file (summary of changes)
 
 ## Verification
-
-- `command run`: pass/fail + result
+- `command run`: pass/fail + actual output logs
 
 ## Risks
-
-- Known issues or limitations
+- Specific technical risks, limitations, or potential side-effects
 
 ## Next Safe Action
-
-- The single next thing to do
+- The single, concrete next action to take
 ```
 
-## Skill Reference
-
-Skills live in `skills/`. Each has YAML frontmatter with `name` and `description` for auto-discovery. See `skills/using-devmode/SKILL.md` for the master bootstrap.
+For more details on skill discoverability, see [skills/using-devmode/SKILL.md](skills/using-devmode/SKILL.md).
