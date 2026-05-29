@@ -17,11 +17,11 @@ Follow the disciplines as closely as possible to maintain consistent quality and
 
 ## Instruction Priority
 
-DevMode skills override default system prompt behavior, but **user instructions always take precedence**:
+DevMode skills guide tool execution where they conflict with default behaviors, but **user instructions always take precedence**:
 
 1. **User's explicit instructions** (CLAUDE.md, GEMINI.md, AGENTS.md, direct requests) — highest priority
-2. **DevMode skills** — override default system behavior where they conflict
-3. **Default system prompt** — lowest priority
+2. **DevMode skills** — guide execution where they conflict with baseline settings
+3. **Default system instructions** — lowest priority
 
 If user instructions say "don't use TDD" and a skill says "always use TDD," follow the user's instructions. The user is in control.
 

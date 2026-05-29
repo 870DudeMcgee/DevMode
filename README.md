@@ -59,16 +59,18 @@ DevMode converts the agent's environment into a **high-leverage discipline harne
 
 ---
 
-## 🛡️ The Four Gates of DevMode
+## DevMode Contract
 
-All development operations are guided by the canonical [DevMode Contract](docs/devmode-contract.md), which structures development into four explicit gates:
+DevMode is governed by the canonical contract in [docs/devmode-contract.md](docs/devmode-contract.md).
 
-1. **Mode Gate**: Classify the task (Investigation vs Mutation) before executing tools.
-2. **Context Gate**: Search before performing any broad file reads.
-3. **Change Gate**: Isolate edits and use the correct workflow.
-4. **Verification Gate**: Provide fresh evidence before claiming completion.
+The short version:
 
-For details on rules priority and violation recovery, see the full [docs/devmode-contract.md](docs/devmode-contract.md).
+1. Mode Gate — classify the task before acting.
+2. Context Gate — search before broad reads.
+3. Change Gate — isolate edits and choose the right workflow.
+4. Verification Gate — provide fresh evidence before claiming completion.
+
+Harness-specific files should route agents to the contract instead of duplicating the full rules.
 
 ---
 

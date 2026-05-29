@@ -1,21 +1,16 @@
 # GitHub Copilot Instructions for DevMode
 
-DevMode is a portable discipline pack for AI-assisted development. It is not a runtime agent framework, model router, or autonomous coding system.
+Read `docs/devmode-contract.md` for the canonical DevMode rules.
+Read `AGENTS.md` for repo-level agent operating rules.
+Use `skills/using-devmode/SKILL.md` to route behavior.
+This harness file is an adapter, not the source of truth.
 
 Instruction priority:
-
 1. Platform, system, developer, and safety instructions
 2. Explicit user instructions
 3. Repository instructions such as this file, `AGENTS.md`, and DevMode skills
 
-Start here:
-
-- Read `AGENTS.md` for general agent operating rules.
-- Read `skills/using-devmode/SKILL.md` if unsure how to apply DevMode.
-- Read only the specific workflow or skill needed for the current task.
-
 Operating rules:
-
 - Prefer targeted search/read operations before opening whole files.
 - Avoid ceremonial output, repeated summaries, and unnecessary restatement.
 - Do not claim completion without verification evidence.

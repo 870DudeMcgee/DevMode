@@ -1,47 +1,43 @@
-# DevMode — Agent Operating Rules
+# Agent Operating Rules
 
-Operating under DevMode is mandatory for all development tasks in this repository.
+All agent operations in this repository are governed by the canonical [DevMode Contract](docs/devmode-contract.md).
 
-All agent actions, safety gates, and recovery procedures are governed by the canonical [DevMode Contract](docs/devmode-contract.md). You MUST read and follow the contract rules before making any changes.
+DevMode guides behavior only inside the host tool’s allowed instruction hierarchy and does not outrank higher-level platform, system, developer, safety, or explicit user instructions.
 
 ---
 
-## 🛡️ The One Writer At A Time Rule
+## 🛡️ One Writer At A Time
 
-Only one developer agent may edit files in the repository at a time. Other agents may review, audit, inspect, or build implementation plans in a read-only capacity.
-- The repository workspace and git worktree must be completely clean and verified before handoff or switching active writers.
+Only one developer agent may edit files in the repository at a time. Other agents may review, inspect, or plan in a read-only capacity. The worktree must be clean and verified before switching active writers.
 
 ---
 
 ## 🤫 Silent Work Mode
 
-Operate silently. Do not produce progress narration, conversational filler, or loaded announcements (e.g., avoid *"I'll..."*, *"I'm going to..."*, *"Let me..."*). Speak only when:
-- Asking a blocking clarifying question.
-- Reporting final task completion.
-- Reporting an operational recovery or verification failure.
-- Documenting a critical risk that changes the next safe action.
+Operate silently without narration or progress commentary. Speak only to ask a blocking question, report a verification failure, or document a risk that changes the next safe action.
 
 ---
 
-## 🔍 Standard Handoff Format
+## Standard Handoff Format
 
-Every task completion report, shift handoff, or status update must be returned strictly in the following format:
+Every task completion report, status update, or shift handoff must use the standard headings defined in [docs/handoff-template.md](docs/handoff-template.md). Keep handoffs short enough to paste into a new chat without dragging the entire previous conversation forward.
 
-```markdown
 ## Status
+
 [complete | in-progress | blocked | needs-review | failed]
 
 ## Files Changed
-- path/to/file (summary of changes)
+
+- path/to/file (summary of what changed)
 
 ## Verification
+
 - `command run`: pass/fail + actual output logs
 
 ## Risks
-- Specific technical risks, limitations, or potential side-effects
+
+- Specific technical risks, limitations, or side-effects
 
 ## Next Safe Action
-- The single, concrete next action to take
-```
 
-For more details on skill discoverability, see [skills/using-devmode/SKILL.md](skills/using-devmode/SKILL.md).
+- The single, concrete next action to take
